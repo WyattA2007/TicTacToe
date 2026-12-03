@@ -1,5 +1,5 @@
 # Player1.py
-#BrandonA218
+# Brandon Agoston
 # author: Stephen Adams
 # date  : 2024-10-19
 #
